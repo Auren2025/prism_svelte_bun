@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@layer base {
+  body, html {
+    @apply h-full w-full overflow-hidden m-0 p-0 bg-zinc-900 text-zinc-100;
+    /* 这里的 bg-zinc-900 让你一开始就拥有极客最爱的深色模式 */
+  }
+  h1 {
+    @apply text-4xl mb-4 font-bold;
+  }
+  h2 {
+    @apply text-2xl font-bold;
+  }
+  h3 {
+    @apply text-xl font-bold;
+  }
+
+}
